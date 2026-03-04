@@ -48,7 +48,7 @@ infobox.innerHTML =
 "Alder: " + animals[1].age + " år<br>" +
 "Føde: " + animals[1].food;
 
-// VIS boksen
+
 infobox.classList.add("show");
 
 setTimeout(function(){
@@ -66,7 +66,7 @@ infobox.innerHTML =
 "Alder: " + animals[2].age + " år<br>" +
 "Føde: " + animals[2].food;
 
-// VIS boksen
+
 infobox.classList.add("show");
 
 setTimeout(function(){
